@@ -79,3 +79,5 @@ Aliases: `/bagadmin`,`/bpadmin`
 `/bpadmin settemplate [player] [template]` - Sets `[player]`'s backpack template to `[template]`
 
 > `[player]` is not required to be online.
+
+![image](https://user-images.githubusercontent.com/29605033/204829224-f170d307-52ce-49af-9ee2-98d4d41d0471.png)
