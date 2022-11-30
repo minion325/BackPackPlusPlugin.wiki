@@ -36,7 +36,7 @@ This command is used to manage players' backpacks.
 Aliases: `/bagadmin`,`/bpadmin`
 
 ## Usage
-* All commands in this section use the permission `bpp.command.admin`
+**All commands in this section use the permission `bpp.command.admin`**
 
 `/bpadmin addmaxslots [player] [slots]` - Adds `[slots]` to `[player]`'s max backpacks slots. This increases the number of slots that can be purchased. 
 
