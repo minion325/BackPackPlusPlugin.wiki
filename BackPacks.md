@@ -20,3 +20,17 @@ The Iron Bars are slots that cannot be purchased.
 ![image](https://user-images.githubusercontent.com/29605033/204827418-5a817432-9b9e-4fd3-b484-33a520632c39.png)
 
 # Template
+
+A template for a backpack defines how the backpack looks when opened for a player.
+
+To learn how to create and edit templates, click [here](https://github.com/minion325/BackPackPlusPlugin/wiki/Templates)
+
+Here are examples of what different templates can look like and these can be set uniquely for each player
+
+![image](https://user-images.githubusercontent.com/29605033/204831710-c697f452-46c8-4d27-bab7-9294456baa61.png)
+
+![image](https://user-images.githubusercontent.com/29605033/204831666-3c4f5989-c26b-4706-a910-13510bb81eec.png)
+
+If you are setting a player's max slots to 9 for example, you can give a template that is just 1 row in size to fit all the backpack contents into as little space as possible.
+
+![image](https://user-images.githubusercontent.com/29605033/204832602-f2fb18e3-7e5e-485a-9687-1f89a0705148.png)
