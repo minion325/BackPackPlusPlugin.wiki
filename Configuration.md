@@ -60,6 +60,9 @@ blacklisted-items:
   - 'BEDROCK'
   - 'WRITTEN_BOOK'
 ```
+
+***
+
 # global_items.yml
 
 Items defined in global_items.yml can be used in all templates without having to redefine them in each template.
