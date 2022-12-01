@@ -1,3 +1,65 @@
+# config.yml
+
+This section will explain what each of the config options do and how they can be used.
+
+## `default-template`
+> This is used to set the template that players are given on their first login
+
+```YAML
+default-template: 'default'
+```
+
+## `database`
+> This allows you to chose how you'd like your data to be saved.
+
+> Data can either be saved in a local file (SQLite) or on your MySQL server.
+
+
+```YAML
+database:
+  type: 'sqlite'
+  host: 'localhost'
+  port: 3306
+  username: 'root'
+  database: 'root'
+  password: 'password'
+```
+`type` can be set to `'sqlite'` or `'mysql'`.
+
+If type is `'sqlite'`, no further configuration is needed. However, if `type` is `'mysql'`, you would need to configure the login details for MySQL
+## `default-owned-slots`
+
+> This is the number of slots a player has unlocked to be used for storage on their first login
+```YAML
+default-owned-slots: 0
+```
+
+## `default-max-slots`
+> This is the default for the max number of slots a player would be able to own if they purchase all their slots.
+```YAML
+default-max-slots: 9
+```
+
+## `max-slot-limit`
+> This is the limit for the number of Max Slots for any player and is a hard limit on backpack size.
+
+> **If this value is lowered after setting it initially, players with more slots than the new value will have the extra data trimmed off**
+
+> Eg. if a player has 1000 slots and you change the max slot limit to 500, the player will lose data from slots 501-1000
+
+> You can use your item blacklist to determine your `max-slot-limit`. If you allow shulkers in backpacks, you should maybe have a lower limit.
+```YAML
+max-slot-limit: 300
+```
+
+## `blacklisted-items`
+> Here you can blacklist items you don't want players putting into their backpacks. 
+```YAML
+blacklisted-items:
+  - 'COMMAND_BLOCK'
+  - 'BEDROCK'
+  - 'WRITTEN_BOOK'
+```
 # global_items.yml
 
 Items defined in global_items.yml can be used in all templates without having to redefine them in each template.
