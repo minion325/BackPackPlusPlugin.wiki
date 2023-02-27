@@ -52,6 +52,16 @@ default-max-slots: 9
 max-slot-limit: 300
 ```
 
+> Setting this to true clears a player's backpack on death without dropping any of the items. If this is set to true it overrides the drop-backpack-on-death setting.
+```YAML
+clear-backpack-on-death: false
+```
+
+> Setting this to true will drop all of a player's backpack items on death. However, if the clear-backpack-on-death setting is also true, then this setting is ignored.
+```YAML
+drop-backpack-on-death: false
+```
+
 ## `blacklisted-items`
 > Here you can blacklist items you don't want players putting into their backpacks. 
 ```YAML
