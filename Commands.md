@@ -64,6 +64,9 @@ Aliases: `/bagadmin`,`/bpadmin`
 
 `/bpadmin listvouchers` - This command lists the vouchers available for use in `/bpadmin givevoucher`.
 
+`/bpadmin open [player] <backpack>` - Opens `<backpack>`'s Backpack for `[player]`
+* If `<backpack>` is not set it defaults to `[player]` and opens `[player]`'s Backpack for themself.
+
 `/bpadmin setmaxslots [player] [slots]` - Sets `[player]`'s max backpacks slots to `[slots]`. 
 * If this is more than the old number of max slots, the player can now purchase more slots. 
 * If this is less than the old number of max slots, but more than the number of unlocked slots, the player now has less slots available for purchase. 
