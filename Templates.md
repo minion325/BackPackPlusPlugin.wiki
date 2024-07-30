@@ -299,7 +299,11 @@ It is just an item.
 no-prev-page-item: 'white-glass'
 ```
 
-## page-turn-sound
+## Sounds
+
+Sounds provided to the plugin can either be in the Spigot format in which you can see all the values via the [Spigot Javadocs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Sound.html). Alternatively, you can use the minecraftt keys for the sound which allows you to use custom sounds.
+
+### page-turn-sound
 **This is not required for a template to load**
 
 This is the sound played when a backpack page is turned.
@@ -307,10 +311,10 @@ This is the sound played when a backpack page is turned.
 A list of sounds for the latest Spigot version can be found [here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Sound.html)
 
 ```YAML
-page-turn-sound: 'ITEM_BOOK_PAGE_TURN'
+page-turn-sound: 'item.book.page_turn'
 ```
 
-## success-sound
+### success-sound
 **This is not required for a template to load**
 
 This is the sound played when a new backpack slot is successfully purchased.
@@ -319,7 +323,7 @@ This is the sound played when a new backpack slot is successfully purchased.
 success-sound: 'ENTITY_PLAYER_LEVELUP'
 ```
 
-## failure-sound
+### failure-sound
 **This is not required for a template to load**
 
 This is the sound played when a new backpack slot cannot be purchased due to an insufficient balance.
