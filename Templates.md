@@ -213,7 +213,7 @@ The above would place the item in columns 7,8 and 9 or row 6.
 
 For more details about specific menu items or placeholders see below.
 
-# next-page-slot
+### next-page-slot
 **This is not required for a template to load**
 
 This is used to set where the next page GUI button is located and what that item should be.
@@ -238,7 +238,7 @@ next-page-slot:
       - ''
       - '&7<page>/<num-pages>'
 ```
-# prev-page-slot
+### prev-page-slot
 **This is not required for a template to load**
 
 This is used to set where the previous page GUI button is located and what that item should be.
@@ -264,7 +264,7 @@ prev-page-slot:
       - '&7<page>/<num-pages>'
 ```
 
-# close-backpack-slot
+### close-backpack-slot
 **This is not required for a template to load**
 
 This is used to set where the close backpack GUI button is located and its item.
