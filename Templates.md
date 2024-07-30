@@ -181,7 +181,39 @@ storage-slots:
 
 If the above is used in the plugin, the first and second rows will be used for storage. However, due to the ordering, the first row will be unlocked from left to right whereas the second row is unlocked from right to left.
 
-## next-page-slot
+
+## Menu Items
+
+Menu items such as `next-page-slot`, `prev-page-slot`, `close-backpack-slot` are referred to as menu items.
+
+None of these items are required for a template to load.
+
+All of these items are defined as such
+
+```YAML
+menu-item:
+  row: 6
+  column: 9
+  item: SEE BELOW FOR MORE DETAILS
+```
+Such an item as defined above will show up in the last inventory slot.
+
+If you wish for this item to appear in multiple spots, define the menu-item as follows
+
+```YAML
+menu-item:
+  slots:
+    - '6:7'
+    - '6:8'
+    - '6:9'
+  item: SEE BELOW FOR MORE DETAILS
+```
+
+The above would place the item in columns 7,8 and 9 or row 6.
+
+For more details about specific menu items or placeholders see below.
+
+# next-page-slot
 **This is not required for a template to load**
 
 This is used to set where the next page GUI button is located and what that item should be.
@@ -206,7 +238,7 @@ next-page-slot:
       - ''
       - '&7<page>/<num-pages>'
 ```
-## prev-page-slot
+# prev-page-slot
 **This is not required for a template to load**
 
 This is used to set where the previous page GUI button is located and what that item should be.
@@ -232,26 +264,7 @@ prev-page-slot:
       - '&7<page>/<num-pages>'
 ```
 
-## no-next-page-item
-**This is not required for a template to load**
-
-This is what replaces the next page item in the last page (when there are no more next pages)
-It is just an item.
-
-```YAML
-no-next-page-item: 'white-glass'
-```
-## no-prev-page-item
-**This is not required for a template to load**
-
-This is what replaces the previous page item in the first page (when there are no more previous pages)
-It is just an item.
-
-```YAML
-no-prev-page-item: 'white-glass'
-```
-
-## close-backpack-slot
+# close-backpack-slot
 **This is not required for a template to load**
 
 This is used to set where the close backpack GUI button is located and its item.
@@ -265,6 +278,25 @@ close-backpack-slot:
   item:
     type: 'BARRIER'
     name: '&cClose Backpack'
+```
+
+# no-next-page-item
+**This is not required for a template to load**
+
+This is what replaces the next page item in the last page (when there are no more next pages)
+It is just an item.
+
+```YAML
+no-next-page-item: 'white-glass'
+```
+# no-prev-page-item
+**This is not required for a template to load**
+
+This is what replaces the previous page item in the first page (when there are no more previous pages)
+It is just an item.
+
+```YAML
+no-prev-page-item: 'white-glass'
 ```
 
 ## page-turn-sound
