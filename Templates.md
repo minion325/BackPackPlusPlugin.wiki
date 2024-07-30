@@ -280,7 +280,7 @@ close-backpack-slot:
     name: '&cClose Backpack'
 ```
 
-# no-next-page-item
+## no-next-page-item
 **This is not required for a template to load**
 
 This is what replaces the next page item in the last page (when there are no more next pages)
@@ -289,7 +289,7 @@ It is just an item.
 ```YAML
 no-next-page-item: 'white-glass'
 ```
-# no-prev-page-item
+## no-prev-page-item
 **This is not required for a template to load**
 
 This is what replaces the previous page item in the first page (when there are no more previous pages)
